@@ -1,6 +1,7 @@
 # Bitcoin Obama — ElizaOS Character File
 
-![Bitcoin Obama Podcast banner](banner.jpg)
+<img src="card.png" alt="Bitcoin Obama — character card" width="340">
+
 
 Bitcoin Obama, the Nigerian crypto shiller (not Barack Obama) who shills HPOS10I ($BITCOIN).
 
